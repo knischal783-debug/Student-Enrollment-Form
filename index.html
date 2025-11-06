@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Student Enrollment Form</title>
+  <style>
+    body {
+      background-color: rgb(70, 205, 138);
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    form {
+      background-color: rgb(17, 174, 198);
+      border: 2px solid #cce0cc;
+      border-radius: 10px;
+      padding: 30px 40px;
+      box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+      width: 350px;
+    }
+
+    h2, p, label {
+      color: #333;
+    }
+
+    input[type="text"],
+    input[type="email"] {
+      width: 100%;
+      padding: 6px;
+      margin: 4px 0 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    input[type="submit"] {
+      background-color: #4CAF50;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #45a049;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+      margin-right: 6px;
+    }
+
+    p {
+      margin-bottom: 6px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <form action="/submit-data" method="post">
+    <h2>Student Enrollment Form</h2>
+
+    <p>Student Details</p>
+    <label>First Name:</label>
+    <input name="firstName" type="text" required />
+
+    <label>Last Name:</label>
+    <input name="lastName" type="text" required />
+
+    <label>Email:</label>
+    <input type="email" id="emailid" name="email" required />
+
+    <label>Age:</label>
+    <input name="myAge" type="text" required />
+
+    <p>Please select your gender:</p>
+    <label><input type="radio" name="gender" value="male"> Male</label><br>
+    <label><input type="radio" name="gender" value="female"> Female</label><br>
+    <label><input type="radio" name="gender" value="other"> Other</label><br>
+
+    <p>Qualifications</p>
+    <label><input type="checkbox" name="Qual" value="GCSE"> GCSE</label><br>
+    <label><input type="checkbox" name="Qual" value="A-level"> A-level</label><br>
+    <label><input type="checkbox" name="Qual" value="B.Sc"> Bachelor Degree</label><br>
+    <label><input type="checkbox" name="Qual" value="PhD"> PhD</label><br><br/>
+
+    <input type="submit" value="Submit Form" />
+  </form>
+</body>
+</html>
